@@ -30,6 +30,7 @@ Accreditation is important because it:
 3. Professional Codes of Conduct
 Software engineers should follow established professional codes of conduct that guide their decisions and behavior. For example, the ACM/IEEE Software Engineering Code of Ethics emphasizes public interest, product quality, professional judgment, and respect for colleagues.
 
+
 Organizations such as ABET (Accreditation Board for Engineering and Technology) evaluate computing and engineering programs against established criteria.
 
 In general, software professionalism ensures that software engineers work responsibly, ethically, and competently, while accreditation helps maintain the quality of software engineering education. Both contribute to building a trustworthy and responsible software engineering profession.
