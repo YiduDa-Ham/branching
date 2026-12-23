@@ -30,6 +30,16 @@ Accreditation is important because it:
 3. Professional Codes of Conduct
 Software engineers should follow established professional codes of conduct that guide their decisions and behavior. For example, the ACM/IEEE Software Engineering Code of Ethics emphasizes public interest, product quality, professional judgment, and respect for colleagues.
 
+Example of Professional Responsibility,
+A software engineer is developing an online banking application and discovers a security vulnerability that could expose customers' financial information. Instead of ignoring the problem to meet the deadline, the engineer reports it and works with the team to fix it before releasing the application.
+
+Additional idea: Professional Accountability
+Professional accountability means that software engineers must be willing to take responsibility for the consequences of their work, including mistakes and failures. They should not blame others or hide errors but should take corrective action and learn from them.
+
+Example of Software Professionalism:
+A software engineer discovers a bug in a company's application that could expose users' personal information. Instead of hiding it, the engineer reports the problem and helps fix it before the software is released. This demonstrates honesty, responsibility, and professional accountability.
+
+
 
 Organizations such as ABET (Accreditation Board for Engineering and Technology) evaluate computing and engineering programs against established criteria.
 
