@@ -33,6 +33,8 @@ Software engineers should follow established professional codes of conduct that 
 Additional example: Accreditation
 A university wants to introduce a new Software Engineering degree program. Before the program receives accreditation, an organization such as ABET evaluates its curriculum, teaching methods, faculty qualifications, laboratory facilities, and learning outcomes. If the program meets the required standards, it can receive accreditation.
 
+Professional Accountability
+Professional accountability means that software engineers must be willing to take responsibility for the consequences of their work, including mistakes and failures. They should not blame others or hide errors but should take corrective action and learn from them.
 Organizations such as ABET (Accreditation Board for Engineering and Technology) evaluate computing and engineering programs against established criteria.
 
 In general, software professionalism ensures that software engineers work responsibly, ethically, and competently, while accreditation helps maintain the quality of software engineering education. Both contribute to building a trustworthy and responsible software engineering profession.
